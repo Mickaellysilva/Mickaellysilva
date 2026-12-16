@@ -9,7 +9,7 @@
 </p>
 <p align="center">
 
-<img src="assets/projetos-titulo.svg" width="100%" alt="Projetos selecionados">
+<img src="assets/projetos-selecionados.svg" width="100%" alt="Projetos selecionados">
 
 <a href="LINK-1"><img src="assets/primeiro-fluxo-llm.svg" width="49%" alt="Primeiro fluxo com LLM"></a>
 <a href="LINK-2"><img src="assets/viabilidade-llms-atendimento-educacional.svg" width="49%" alt="Viabilidade de LLMs no atendimento educacional"></a>
