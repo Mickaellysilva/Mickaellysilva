@@ -11,6 +11,7 @@
 
 <img src="assets/projeto-selecionado.svg" width="100%" alt="Projetos selecionados">
 
+
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
 </p>
