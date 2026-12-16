@@ -2,7 +2,7 @@
 <img src="./assets/cabecalho.svg" width="100%" alt="Mickaelly Silva: Ciência da Computação, backend Java e SQL, Python e IA">
 </p>
 <p align="center">
-<img src="./assets/impacto.svg" width="100%" alt="12 meses de imersão Java, 7 certificados e cursos, 16 requisitos funcionais, 4 projetos">
+<img src="./assets/impacto.svg" width="100%" alt="3 meses de imersão Java, 7 certificados e cursos,  6 semestres concluídos, 4 projetos">
 </p>
 <p align="center">
 <img src="./assets/como-trabalho.svg" width="100%" alt="Como eu trabalho: entender, especificar, construir, testar">
