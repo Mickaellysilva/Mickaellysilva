@@ -9,7 +9,7 @@
 <text x="52" y="48" style="text-anchor:start;font:23px Georgia,serif;fill:#f1ede6">Trajetória acadêmica</text>
 <text x="34" y="72" style="text-anchor:start;font:13px Arial,sans-serif;fill:#aba59b">Do curso técnico à graduação, um voo de cada vez</text>
 
-<path d="M140 460 L252 408 L364 356 L476 304 L588 252 L700 200 L812 148" fill="none" stroke="#c4a7f0" stroke-width="2" stroke-dasharray="3 8"/>
+<animateMotion dur="14s" repeatCount="indefinite" path="M140 460 C196 460 196 408 252 408 S308 356 364 356 S420 304 476 304 S532 252 588 252 S644 200 700 200 S756 148 812 148"/>  
 <g fill="#c4a7f0">
   <circle cx="140" cy="460" r="6"/><circle cx="252" cy="408" r="6"/><circle cx="364" cy="356" r="6"/>
   <circle cx="476" cy="304" r="6"/><circle cx="588" cy="252" r="6"/><circle cx="700" cy="200" r="6"/>
