@@ -9,7 +9,7 @@
 </p>
 <p align="center">
 
-<img src="assets/projetos-selecionados.svg" width="100%" alt="Projetos selecionados">
+<img src="assets/projeto-selecionado.svg" width="100%" alt="Projetos selecionados">
 
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
