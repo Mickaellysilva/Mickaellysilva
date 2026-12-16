@@ -53,7 +53,8 @@
 ## 🔥 Sequência de contribuições
  
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=default&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A&border=1E3A8A" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mickaellysilva
+   &theme=default&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A&border=1E3A8A" />
 </p>
  
 ---
