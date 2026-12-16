@@ -10,18 +10,17 @@
 <p align="center">
 <img src="./assets/projetos-titulo.svg" width="100%" alt="Projetos selecionados">
 </p>
-<p align="center">
-<a href="https://github.com/Mickaellysilva/Jornada-"><img src="./assets/projeto-jornada.svg" width="49%" alt="Jornada+"></a>
-<a href="https://github.com/Mickaellysilva?tab=repositories"><img src="./assets/projeto-roteiro.svg" width="49%" alt="Gerador de roteiros com IA"></a>
-<a href="https://github.com/Mickaellysilva?tab=repositories"><img src="./assets/projeto-tecnomanut.svg" width="49%" alt="TecnoManut"></a>
-<a href="https://github.com/Mickaellysilva?tab=repositories"><img src="./assets/projeto-ponto.svg" width="49%" alt="Ponto eletrônico"></a>
-</p>
+
+- [Primeiro fluxo com LLM](https://github.com/Mickaellysilva/P0---Primeiro-fluxo-com-LLM-)
+- [Viabilidade de LLMs no atendimento educacional](https://github.com/Mickaellysilva/viabilidade-llm-atendimento-educacional)
+- [Mapa de Acessibilidade](https://github.com/jaqueline-silva4/Mapa-Acessibilidade)
+- [Sistema de Controle de Vacinação](https://github.com/Mickaellysilva/SistemaDeControleDeVacinacao)
+
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
 </p>
-<!-- TROQUE SEU-USUARIO pelo final do endereço do seu LinkedIn -->
 <p align="center">
-<a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="./assets/linkedin.svg" width="100%" alt="Conectar no LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mickaellys/"><img src="./assets/linkedin.svg" width="100%" alt="Conectar no LinkedIn"></a>
 </p>
 <p align="center">
 <a href="https://busca-cv-lattes.cnpq.br/curriculo/9323823190207254"><img src="./assets/lattes.svg" width="100%" alt="Currículo Lattes"></a>
