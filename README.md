@@ -1,77 +1,81 @@
-<div align="center">
-
-<img src="https://i.pinimg.com/736x/93/e7/55/93e75560ea51cc2537607cf67cabae74.jpg" width="100%" />
-
-<h1>Oi 👋, eu sou a Mickaelly Silva</h1>
-
-<h3>Estudante de Ciência da Computação</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&lines=Backend+%E2%80%A2+Java+%E2%80%A2+SQL+%E2%80%A2+Python;Dados+e+IA+aplicada;Um+projeto+de+cada+vez" alt="Typing SVG" />
-
-<p><i>Construindo sistemas backend confiáveis, com código limpo e foco em resolver problemas reais.</i></p>
-
-</div>
-
-<h2 align="center">🚀 Sobre mim</h2>
-
-<img align="right" src="https://i.pinimg.com/1200x/b8/09/f1/b809f165a714ca2c7deb75cfddfdce57.jpg" width="320" />
-
-<p><b>Mickaelly Silva</b>, acadêmica de Ciência da Computação no IFCE (6º semestre), construindo minha trajetória rumo à Engenharia de Software com foco em backend.</p>
-
-<p>Gosto de construir aplicações que resolvem problemas reais: já desenvolvi APIs REST com autenticação JWT, sistemas web e uma aplicação desktop com testes automatizados.</p>
-
-<p>Atualmente, aprofundo Java e bancos de dados relacionais e estou explorando <b>Python, análise de dados e IA aplicada</b> por meio de projetos.</p>
-
-<p>Meu objetivo: um estágio remoto em backend, aprendendo em produção, um projeto de cada vez.</p>
-
-<br clear="right" />
-
-<h2 align="center">🤝 Conecte-se </h2>
-
+<!-- Troque SEU-USUARIO, SEU NOME e os links marcados com 👈 -->
+ 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mickaellys/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/mickaellyy.s/"><img src="https://img.shields.io/badge/Instagram-21262D?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/Mickaellysilva"><img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="assets/coruja.png" width="110" alt="Coruja" />
 </p>
-
-<h2 align="center">💻 Tecnologias </h2>
-
+ 
+<h1 align="center">Oi, eu sou SEU NOME 👋</h1>
+ 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,react,nodejs,php,laravel,mysql,html,css,bootstrap,git,github,vscode" />
+  <b>Estudante de Ciência da Computação · Engenharia de Software e de IA · Automação com IA</b><br/>
+  <i>Transformo problemas bagunçados em sistemas simples que as pessoas usam de verdade.</i><br/>
+  Bacharelado em Ciência da Computação no IFCE Campus Iguatu · Turma 2024.1
 </p>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
+ 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mickaellysilva&theme=github_dark" width="100%" />
+  <img src="https://img.shields.io/badge/IFCE-Iguatu-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Engenharia%20de%20IA-1D4ED8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Engenharia%20de%20Software-3B82F6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Marketing-60A5FA?style=for-the-badge" />
 </p>
-
+ 
+---
+ 
+## 📊 Impacto
+*Números do meu trabalho até agora*
+ 
+| **2** | **1** | **1** | **5+** |
+|:---:|:---:|:---:|:---:|
+| resumos expandidos no CONNEPI | apresentação no IV Workshop da Ciência da Computação (2025) | minicurso de informática básica na APAE de Iguatu | projetos construídos |
+ 
+---
+ 
+## 🧭 Como eu trabalho
+> **Eu encontro o que está desorganizado em um processo e transformo em algo que as pessoas conseguem usar.**
+ 
+| 1️⃣ **Ouvir** | 2️⃣ **Mapear** | 3️⃣ **Definir** | 4️⃣ **Executar** |
+|:---|:---|:---|:---|
+| Entender quem vive o problema | Desenhar o fluxo e achar onde se perde tempo | Requisitos claros e próxima ação pequena | Menos planejamento infinito, mais execução consistente |
+ 
+---
+ 
+## 🚀 Trabalhos selecionados
+*Projetos entregues e o que construí neles*
+ 
+| | |
+|:---|:---|
+| **♿ Plataforma Web de Acessibilidade**<br/>Projeto de extensão do curso, com parceria pretendida com escolas estaduais de educação profissional e a APAE.<br/>`Web` `Acessibilidade` | **🎯 Planejador de Metas**<br/>Metas por áreas da vida, por mês ou ano, com submetas e marcação de conclusão.<br/>`HTML` `CSS` `JavaScript` |
+| **🗂️ PROJECT HUB**<br/>Workspace no Notion para gerir vários projetos e transformar planejamento em execução.<br/>`Notion` `Produtividade` | **🎓 Graduação Livre**<br/>Site inspirado no facul.dev com cursos gratuitos com certificado, organizados como uma grade de 1 ano.<br/>`Web` `Engenharia de IA` |
+| **💰 Sistema de Gestão Financeira**<br/>Controle de renda, gastos, reserva e investimentos com resumos mensais.<br/>`HTML` `JavaScript` | **📄 SEU PROJETO DE IA**<br/>Descreva aqui o que ele faz 👈<br/>`Python` `IA` |
+ 
+---
+ 
+## 🔥 Sequência de contribuições
+ 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mickaellysilva&theme=github_dark" height="200" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mickaellysilva&theme=github_dark&utcOffset=-3" height="200" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=default&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A&border=1E3A8A" />
 </p>
-
+ 
+---
+ 
+## 🛤️ Trajetória
+ 
+| Período | O que aconteceu |
+|:---|:---|
+| **2024.1** | 🎓 Entrei em Ciência da Computação no IFCE Iguatu |
+| **2024–2025** | 🤝 Extensão: minicurso de informática básica na APAE de Iguatu e curso de lógica e C |
+| **2025** | 🎤 Apresentação no IV Workshop da Ciência da Computação e 2 resumos expandidos no CONNEPI (como coautora) |
+| **2026** | 🌐 Projeto de extensão: Plataforma Web de Acessibilidade |
+| **2027** | 🎯 Foco em Engenharia de IA e Engenharia de Software |
+| **2028.1** | 🏁 Conclusão prevista da graduação |
+ 
+---
+ 
+## 🔗 Links
+ 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mickaellysilva&theme=github_dark" height="200" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mickaellysilva&theme=github_dark" height="200" />
+  <a href="https://linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://SEU-SITE"><img src="https://img.shields.io/badge/Site%20pessoal-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://SEU-PROJETO-IA"><img src="https://img.shields.io/badge/Projetos%20de%20IA-3B82F6?style=for-the-badge&logo=openai&logoColor=white" /></a>
 </p>
-
-<h2 align="center">🎓 Certificações</h2>
-
-- 🎓 **Introduction to Software Engineering** — IBM (jun de 2026)
-- 🎓 **Desenvolvimento Full Stack** — IEL Hub de Carreiras (mai de 2026)
-- 🎓 **Google: Inteligência Artificial e Produtividade** — Santander Open Academy (set de 2025)
-
-<h2 align="center">📌 Projetos em Destaque</h2>
-
-- 📌 **[Sistema de Triagem](https://github.com/Mickaellysilva/Sistema-de-Triagem)** — Sistema voltado para o processo de triagem, organizando o atendimento de forma prática e eficiente.
-- 📌 **[Digital Store Backend](https://github.com/Mickaellysilva/Projeto-Digital-Store-Backend)** — API REST para uma loja virtual, feita em Node.js com Express, Sequelize (MySQL) e autenticação JWT.
-- 📌 **[FinTrack](https://github.com/Mickaellysilva/fintrack-api)** — Aplicação desktop em Java com JavaFX e testes automatizados em JUnit 5.
-- 📌 **[Sistema de Controle de Vacinação](https://github.com/Mickaellysilva/SistemaDeControleDeVacinacao)** — Aplicação orientada a objetos para gerenciar cadastro, aplicações e esquema vacinal.
-- 📌 **[Mini Projeto Biblioteca](https://github.com/Mickaellysilva/Mini-projeto-Biblioteca)** — Aplicação orientada a objetos para gerenciar os livros de uma biblioteca.
-
-<h2 align="center">🐍 Histórico de Contribuições</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mickaellysilva/Mickaellysilva/output/snake.svg" width="100%" />
-</p>
+ 
