@@ -53,3 +53,7 @@
     <circle cx="8" cy="-8" r="4"><animate attributeName="r" values="4;4;.6;4" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></circle>
   </g>
   <path d="M-4 0 L4 0 L0 7Z" fill="#e8a94a"/>
+  <path d="M-9 23v5M-4 24v5M4 24v5M9 23v5" stroke="#e8a94a" stroke-width="2.5"/>
+  <animateMotion dur="14s" repeatCount="indefinite" path="M140 460 L252 408 L364 356 L476 304 L588 252 L700 200 L812 148"/>
+</g>
+</svg>
