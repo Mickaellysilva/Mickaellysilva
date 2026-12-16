@@ -10,10 +10,10 @@
 <p align="center">
 <img src="CAMINHO/projetos-titulo.svg" width="100%" alt="Projetos selecionados">
 
-<a href="LINK-DO-PROJETO-1"><img src="assents/projeto-jornada.svg" width="49%" alt="Primeiro fluxo com LLM"></a>
-<a href="LINK-DO-PROJETO-2"><img src="assents/projeto-ponto.svg" width="49%" alt="Viabilidade de LLMs no atendimento educacional"></a>
-<a href="LINK-DO-PROJETO-3"><img src="assents/projeto-roteiro.svg" width="49%" alt="Mapa de Acessibilidade"></a>
-<a href="LINK-DO-PROJETO-4"><img src="assents/projeto-tecnomanut.svg" width="49%" alt="Sistema de Controle de Vacinação"></a>
+<a href="LINK-DO-PROJETO-1"><img src="assents/primeiro-fluxo-llm.svg" width="49%" alt="Primeiro fluxo com LLM"></a>
+<a href="LINK-DO-PROJETO-2"><img src="viabilidade-llms-atendimento-educacional.svg" width="49%" alt="Viabilidade de LLMs no atendimento educacional"></a>
+<a href="LINK-DO-PROJETO-3"><img src="mapa-acessibilidade.svg" width="49%" alt="Mapa de Acessibilidade"></a>
+<a href="LINK-DO-PROJETO-4"><img src="sistema-controle-vacinacao.svg" width="49%" alt="Sistema de Controle de Vacinação"></a>
 
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
