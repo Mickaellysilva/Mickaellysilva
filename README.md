@@ -8,13 +8,12 @@
 <img src="./assets/como-trabalho.svg" width="100%" alt="Como eu trabalho: entender, especificar, construir, testar">
 </p>
 <p align="center">
-<img src="./assets/projetos-titulo.svg" width="100%" alt="Projetos selecionados">
-</p>
+<img src="CAMINHO/projetos-titulo.svg" width="100%" alt="Projetos selecionados">
 
-- [Primeiro fluxo com LLM](https://github.com/Mickaellysilva/P0---Primeiro-fluxo-com-LLM-)
-- [Viabilidade de LLMs no atendimento educacional](https://github.com/Mickaellysilva/viabilidade-llm-atendimento-educacional)
-- [Mapa de Acessibilidade](https://github.com/jaqueline-silva4/Mapa-Acessibilidade)
-- [Sistema de Controle de Vacinação](https://github.com/Mickaellysilva/SistemaDeControleDeVacinacao)
+<a href="LINK-DO-PROJETO-1"><img src="CAMINHO/projeto-jornada.svg" width="49%" alt="Primeiro fluxo com LLM"></a>
+<a href="LINK-DO-PROJETO-2"><img src="CAMINHO/projeto-ponto.svg" width="49%" alt="Viabilidade de LLMs no atendimento educacional"></a>
+<a href="LINK-DO-PROJETO-3"><img src="CAMINHO/projeto-roteiro.svg" width="49%" alt="Mapa de Acessibilidade"></a>
+<a href="LINK-DO-PROJETO-4"><img src="CAMINHO/projeto-tecnomanut.svg" width="49%" alt="Sistema de Controle de Vacinação"></a>
 
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
