@@ -3,7 +3,8 @@ name: Atualizar cabeçalho
 on:
   push:
     branches: [main]
-    paths-ignore: ['assets/**']
+    paths-ignore:
+      - 'assets/**'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -16,14 +17,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/gerar.py
+
+      - name: Gerar cabeçalho
+        run: python scripts/gerar.py
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-      - run: |
+
+      - name: Salvar cabeçalho
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/cabecalho.svg
-          git diff --staged --quiet || (git commit -m "Atualizar cabeçalho" && git push)v
+          if ! git diff --staged --quiet; then
+            git commit -m "Atualizar cabeçalho"
+            git push
+          fi
