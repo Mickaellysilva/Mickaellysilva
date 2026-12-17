@@ -19,7 +19,7 @@
 <img src="./assets/jornada.svg" width="100%" alt="Jornada: análise de dados (Google + CIEE), Trends.IA e Python (Cisco) em andamento; Desenvolvedor Java (Capacita Brasil); Engenharia de Software; Full Stack; Java I">
 </p>
 <p align="center">
-<img src="./assets/tecnologias.svg" width="100%" alt="Tecnologias: Java, Python, SQL, Git e GitHub">
+<a href="https://github.com/Mickaellysilva?tab=repositories"><img src="./assets/tecnologias.svg" width="100%" alt="Tecnologias: Java, Python, SQL, Git e GitHub"></a>
 </p>
 
 <p align="center">
