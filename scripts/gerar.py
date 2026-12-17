@@ -27,14 +27,14 @@ def contribuicoes():
     if not token:
         return None
     q = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
-           weeks{contributionDays{date contributionCount}}}}}}"""
+           weeks{contributionDays{date contributionCount contributionLevel}}}}}}"""
     req = urllib.request.Request("https://api.github.com/graphql",
           json.dumps({"query": q, "variables": {"u": USUARIO}}).encode(),
           {"Authorization": f"bearer {token}"})
     with urllib.request.urlopen(req, timeout=30) as r:
         data = json.load(r)
     return data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-
+    
 def sequencia(semanas):
     dias = [d for s in semanas for d in s["contributionDays"]]
     # hoje ainda sem commit não quebra a sequência
