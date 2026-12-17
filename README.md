@@ -11,10 +11,17 @@
 
 <img src="assets/projetos-selecionados.svg" width="100%" alt="Projetos selecionados">
 
-
 <p align="center">
 <img src="./assets/experiencia.svg" width="100%" alt="Linha do tempo de 2025 a 2026">
 </p>
+
+<p align="center">
+<img src="./assets/jornada.svg" width="100%" alt="Jornada: análise de dados (Google + CIEE), Trends.IA e Python (Cisco) em andamento; Desenvolvedor Java (Capacita Brasil); Engenharia de Software; Full Stack; Java I">
+</p>
+<p align="center">
+<img src="./assets/tecnologias.svg" width="100%" alt="Tecnologias: Java, Python, SQL, Git e GitHub">
+</p>
+
 <p align="center">
 <a href="https://www.linkedin.com/in/mickaellys/"><img src="./assets/linkedin.svg" width="100%" alt="Conectar no LinkedIn"></a>
 </p>
