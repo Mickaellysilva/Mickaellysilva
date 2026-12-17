@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="859" height="389" rx="16" fill="#1e1c19" stroke="#37332d"/>
 <circle cx="38" cy="41" r="5" fill="#c4a7f0"/>
 <text x="52" y="48" font-family="Georgia,'Times New Roman',serif" font-size="23" fill="#f1ede6">Experiência</text>
-<text x="34" y="72" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#aba59b">De fluxos bagunçados a soluções funcionando, uma etapa de cada vez</text>
+<text x="34" y="72" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#aba59b">Tirando ideias do papel</text>
 <path d="M70,330 C140,330 170,308 240,306 C340,304 380,244 480,222 C560,204 640,178 735,160" fill="none" stroke="#f1ede6" stroke-width="1.8" stroke-linecap="round"/>
 <ellipse cx="150" cy="322" rx="9" ry="4" transform="rotate(35 150 322)" fill="#9aa88a"/>
 <ellipse cx="360" cy="268" rx="9" ry="4" transform="rotate(-35 360 268)" fill="#9aa88a"/>
