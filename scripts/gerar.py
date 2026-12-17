@@ -55,6 +55,8 @@ def coruja():
             '<circle cx="8" cy="-8" r="4"><animate attributeName="r" values="4;4;.6;4" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></circle></g>'
             '<path d="M-4 0 L4 0 L0 7Z" fill="#e8a94a"/><path d="M-9 23v5M-4 24v5M4 24v5M9 23v5" stroke="#e8a94a" stroke-width="2.5"/>')
 
+NIVEIS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+
 def cabecalho():
     semanas = contribuicoes()
     b = t(34, 52, "Olá, eu sou Mickaelly Silva", 14, MUTED)
@@ -63,27 +65,25 @@ def cabecalho():
     b += t(34, 160, "Curiosidade de coruja, constância de commit.", 24, BLUE, SERIF, 'font-style="italic"')
     b += t(34, 188, "Construindo projetos, um bloco lilás de cada vez", 14, MUTED)
     cores = ["#2b2824", "#362c47", "#584580", "#8a6cbc", "#c4a7f0"]
-    rnd = random.Random(7)
-    for col in range(46):
-        for lin in range(7):
-            if semanas:
-                dias = semanas[-46:]
-                if col >= len(dias) or lin >= len(dias[col]["contributionDays"]):
-                    continue
-                c = dias[col]["contributionDays"][lin]["contributionCount"]
-                nivel = 0 if c == 0 else min(4, 1 + c // 3)
-            else:
-                nivel = rnd.choices(range(5), [70, 10, 10, 6, 4])[0]
-            b += f'<rect x="{18+col*18}" y="{214+lin*18}" width="15" height="15" rx="2" fill="{cores[nivel]}"/>'
+    X0, Y0, P, S = 33, 214, 15, 12
     if semanas:
+        for col, semana in enumerate(semanas[-53:]):
+            for lin, d in enumerate(semana["contributionDays"]):
+                nivel = NIVEIS.get(d["contributionLevel"], 0)
+                b += f'<rect x="{X0+col*P}" y="{Y0+lin*P}" width="{S}" height="{S}" rx="2" fill="{cores[nivel]}"/>'
         n = sequencia(semanas)
         legenda = f"Sequência atual: {n} dia{'s' if n != 1 else ''}"
     else:
+        rnd = random.Random(7)
+        for col in range(53):
+            for lin in range(7):
+                nivel = rnd.choices(range(5), [70, 10, 10, 6, 4])[0]
+                b += f'<rect x="{X0+col*P}" y="{Y0+lin*P}" width="{S}" height="{S}" rx="2" fill="{cores[nivel]}"/>'
         legenda = "Rastreador de sequência · aguardando a primeira atualização"
-    b += t(34, 364, legenda, 13, BLUE)
-    b += (f'<g><animateTransform attributeName="transform" type="translate" values="60 270;780 270;60 270" dur="24s" repeatCount="indefinite"/>'
+    b += t(34, 346, legenda, 13, BLUE)
+    b += (f'<g><animateTransform attributeName="transform" type="translate" values="60 266;780 266;60 266" dur="24s" repeatCount="indefinite"/>'
           f'<g>{coruja()}<animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="1.2s" repeatCount="indefinite"/></g></g>')
-    salvar("cabecalho.svg", 860, 384, b)
+    salvar("cabecalho.svg", 860, 366, b)
 
 def impacto():
     b = titulo("Impacto", "Números da minha jornada até aqui")
@@ -158,5 +158,4 @@ def conectar():
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    for f in (cabecalho, impacto, como, projetos, experiencia, conectar):
-        f()
+    cabecalho()
