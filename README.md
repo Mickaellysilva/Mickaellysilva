@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/cabecalho.svg" width="100%" alt="Mickaelly Silva: Ciência da Computação, backend Java e SQL, Python e IA">
+<img src="./assets/cabecalho.svg" width="100%" alt="Mickaelly Silva: Estudante de Ciência da Computação · rumo a Engenharia de Software & IA">
 </p>
 <p align="center">
 <img src="./assets/impacto.svg" width="100%" alt="3 meses de imersão Java, 7 certificados e cursos,  6 semestres concluídos, 4 projetos">
